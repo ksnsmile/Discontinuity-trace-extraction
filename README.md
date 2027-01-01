@@ -49,3 +49,11 @@ In postprocessing there are 3 parameters as belows
 - hole_min_distance: minimum distance between holes
 - hole_gridsearch_distance: distance between hole candidates
 - fragile_clearance: distance from edges to refine clearance areas
+
+<!-- docs:faq:9173716c -->
+## FAQ
+
+Most setup problems come from a missing runtime or an outdated dependency cache.
+
+- Configuration is ignored: confirm the file path and the override order.
+<!-- /docs:faq:9173716c -->
